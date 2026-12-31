@@ -167,4 +167,4 @@ sudo tail -f /var/ossec/logs/alerts/alerts.log
 ---
 
 ## 📄 Full Documentation
-📂 View the complete 15-page technical report with lab screenshots in this repository: [`Week 3 SOC Internship Report - Hassan Zaman.pdf`](./Week%203%20SOC%20Internship%20Report%20-%20Hassan%20Zaman.pdf)
+* 📖 **View Report on GitHub:** [`Week 3 SOC Internship Report - Hassan Zaman.pdf`](./Week%203%20SOC%20Internship%20Report%20-%20Hassan%20Zaman.pdf)
