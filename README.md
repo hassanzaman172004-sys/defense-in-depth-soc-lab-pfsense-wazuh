@@ -1,5 +1,6 @@
 # defense-in-depth-soc-lab-pfsense-wazuh
 End-to-end Blue Team SOC lab integrating pfSense, Squid Proxy, ClamAV (C-ICAP), Syslog-NG, and Wazuh SIEM with custom rules, EICAR malware blocking, and Incident Response.
+
 # 🛡️ Defense-in-Depth SOC Monitoring Lab: pfSense, Squid Proxy, ClamAV & Wazuh SIEM
 
 > **Consolidated Malware Detection, Centralized Logging & Incident Response Documentation**  
@@ -166,5 +167,4 @@ sudo tail -f /var/ossec/logs/alerts/alerts.log
 ---
 
 ## 📄 Full Documentation
-📂 View the complete 15-page technical report with lab screenshots in this repository: defense-in-depth-soc-lab-pfsense-wazuh
-/Week 3 SOC Internship Report - Hassan Zaman.pdf
+📂 View the complete 15-page technical report with lab screenshots in this repository: [`Week 3 SOC Internship Report - Hassan Zaman.pdf`](./Week%203%20SOC%20Internship%20Report%20-%20Hassan%20Zaman.pdf)
