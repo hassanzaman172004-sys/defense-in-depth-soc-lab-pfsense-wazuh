@@ -166,6 +166,5 @@ sudo tail -f /var/ossec/logs/alerts/alerts.log
 
 ---
 
-## 📄 Full Documentation
-* 📖 **View Report on GitHub:** [Week 3 SOC Internship Report - Hassan Zaman.pdf](https://github.com)
-
+## 📂 Repository Contents
+* 📄 **[Full Investigation Report (PDF)](./Week%203%20SOC%20Internship%20Report%20-%20Hassan%20Zaman.pdf)** — Complete step-by-step Week 03 Malware Incident Response report covering Oracle VM VirtualBox lab setup (Kali Linux client, pfSense, Snort, Wazuh SIEM & FIM, ClamAV), EICAR testing, hashes/IOCs/IOAs, MITRE ATT&CK mapping, and the NIST SP 800-61 Rev. 2 incident response plan.
